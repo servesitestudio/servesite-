@@ -1,82 +1,66 @@
 <div align="center">
 
+<img src="https://img.shields.io/badge/SERVESITE-0B1220?style=for-the-badge&logoColor=white" />
+
 # SERVESITE
 
-### We Build. You Grow.
+### **WE BUILD. YOU GROW.**
 
-**Modern websites and digital experiences for businesses ready to grow online.**
+**Websites that turn your digital presence into a business asset.**
 
 <br>
 
-<a href="https://servesites.vercel.app/">
-<img src="https://img.shields.io/badge/🌐_Website-Visit_ServeSite-2563EB?style=for-the-badge" alt="Website">
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/company/servesite/">
-<img src="https://img.shields.io/badge/LinkedIn-ServeSite-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+[![Website](https://img.shields.io/badge/🌐_Website-Visit_ServeSite-2563EB?style=for-the-badge)](https://servesites.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow_ServeSite-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/servesite/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_Our_Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/servesite-)
+
+<br>
+
+**Student-founded • Business-focused • Direct developer communication**
 
 </div>
 
 ---
 
-## ✦ About ServeSite
+# ✦ THE IDEA
 
-**ServeSite** is a student-founded web development studio created by **Vishal** and **Milanjyoti Ray**, both pursuing a **BS in Data Science at IIT Madras**.
+> ### **Your business deserves more than just a social media page.**
 
-We work directly with businesses to design and develop modern, responsive and performance-focused websites that strengthen their digital presence.
+Today, customers search before they visit.
 
-We don't believe every business needs the same website.
+They look for your:
 
-We first understand the business, its customers and its goals — then build a solution around what actually matters.
+**Menu · Services · Reviews · Location · Photos · Pricing · Contact**
 
-> **We don't just build websites.  
-> We build digital experiences that help businesses earn trust, attract customers and grow.**
+ServeSite helps businesses bring all of that together into a **professional digital experience**.
 
----
+We design and develop modern websites for:
 
-## 🚀 What We Build
-
-| Service | What We Deliver |
-|---|---|
-| 🍽️ **Restaurant Websites** | Menus, galleries, maps, WhatsApp, reservations & more |
-| ☕ **Café Websites** | Modern visual experiences built around your brand |
-| 💼 **Business Websites** | Professional websites for companies and local businesses |
-| 🎯 **Landing Pages** | High-converting pages for products, services & campaigns |
-| ⚡ **Dynamic Websites** | Admin panels, databases & dynamic content |
-| 🔄 **Website Redesign** | Modernize outdated websites & improve UX |
-| 🛒 **E-commerce** | Product catalogues, carts & online payment workflows |
-| 🛠️ **Maintenance** | Updates, fixes, optimization & ongoing support |
+**Restaurants · Cafés · Coaching Institutes · Local Businesses · Startups · Professionals · Growing Brands**
 
 ---
 
-## 🎯 Our Approach
+# ◉ WHO IS SERVESITE?
+
+**ServeSite** is a student-founded web development studio created by:
+
+### **Vishal × Milanjyoti Ray**
+
+Both of us are pursuing a **BS in Data Science at IIT Madras** and are exploring the intersection of technology, design and real-world business problems.
+
+We started ServeSite with a simple idea:
+
+> **Businesses should be able to get a professional website without unnecessary agency overhead.**
+
+Instead of treating every client like another order, we first understand:
 
 ```text
-DISCOVER
-   ↓
-Understand the business
-   ↓
-PLAN
-   ↓
-Define pages & functionality
-   ↓
-DESIGN
-   ↓
-Create the user experience
-   ↓
-BUILD
-   ↓
-Develop the website
-   ↓
-TEST
-   ↓
-Performance & usability checks
-   ↓
-LAUNCH
-   ↓
-Deploy & optimize
-   ↓
-GROW
-   ↓
-Support & improvements
+YOUR BUSINESS
+      ↓
+YOUR CUSTOMERS
+      ↓
+YOUR GOALS
+      ↓
+YOUR REQUIREMENTS
+      ↓
+THE RIGHT WEBSITE
