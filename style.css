@@ -24,5 +24,6 @@
 @media(max-width:700px){.work-grid,.founder-grid{grid-template-columns:1fr;gap:30px}.project-info{align-items:start;flex-direction:column}.project-info h3{font-size:22px}.prototype-note{white-space:normal}.founder-card{padding:25px}.contact-channels{margin-top:35px}.hero-visual{height:390px}.brand-logo{width:40px;height:40px}.brand-logo img{width:116px;height:116px;left:-38px;top:-21px}}
 .immigrant-preview{aspect-ratio:2.05}
 .immigrant-preview img{width:100%;height:auto;object-fit:initial}
+.immigrant-preview{aspect-ratio:1.55;background:#142c2d url('assets/immigrant-concept-screenshot.png') center top/cover no-repeat}.immigrant-preview iframe{position:absolute;top:0;left:0;width:200%;height:200%;border:0;transform:scale(.5);transform-origin:top left;pointer-events:none}
 .work{position:relative}
 .founder-photo{width:88px;height:88px;object-fit:cover;object-position:center 30%;border-radius:18px;display:block;background:#f5e8d9}
