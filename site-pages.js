@@ -1,5 +1,21 @@
 if (window.lucide) window.lucide.createIcons();
 
+const mobileMenu = document.querySelector('.page-mobile-menu');
+if (mobileMenu) {
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && mobileMenu.open) {
+      mobileMenu.open = false;
+      mobileMenu.querySelector('summary').focus();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (mobileMenu.open && !mobileMenu.contains(event.target)) mobileMenu.open = false;
+  });
+}
+
+const year = document.querySelector('#year');
+if (year) year.textContent = new Date().getFullYear();
+
 document.querySelectorAll('[data-pricing-toggle]').forEach(button => {
   button.addEventListener('click', () => {
     const market = button.dataset.pricingToggle;
@@ -30,12 +46,14 @@ if (planner) {
   const resultPackage = document.querySelector('#planner-package');
   const resultWhatsApp = document.querySelector('#planner-whatsapp');
   const plannerError = document.querySelector('#planner-error');
+  let hasRecommendation = false;
   planner.querySelectorAll('[data-choice]').forEach(button => {
     button.addEventListener('click', () => {
       const key = button.dataset.choice;
       selections[key] = button.dataset.value;
       planner.querySelectorAll(`[data-choice="${key}"]`).forEach(item => item.setAttribute('aria-pressed', String(item === button)));
       plannerError.textContent = '';
+      if (hasRecommendation) makeRecommendation();
     });
   });
   const details = {
@@ -71,6 +89,17 @@ if (planner) {
     resultWhatsApp.href = `https://wa.me/917011748831?text=${encodeURIComponent(message)}`;
     resultWhatsApp.hidden = false;
     plannerError.textContent = '';
+    hasRecommendation = true;
   };
-  document.querySelector('#planner-submit').addEventListener('click', makeRecommendation);
+  document.querySelector('#planner-submit').addEventListener('click', () => {
+    makeRecommendation();
+    if (hasRecommendation && !plannerError.textContent) {
+      const result = document.querySelector('.planner-result');
+      result.focus({preventScroll: true});
+      result.scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    }
+  });
+  document.querySelector('#planner-notes').addEventListener('input', () => {
+    if (hasRecommendation) makeRecommendation();
+  });
 }
