@@ -1,0 +1,2 @@
+html,body{max-width:100%;overflow-x:clip}
+@media(max-width:1000px){.starter-footer{align-items:flex-start;flex-direction:column;gap:20px}.starter-actions{justify-content:flex-start}}
