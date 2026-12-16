@@ -15,3 +15,28 @@
 @media(max-width:900px){.page-header-inner{min-height:70px}.page-brand-logo{width:40px;height:40px}.page-brand-logo img{width:116px;height:116px;left:-38px;top:-21px}}
 @view-transition{navigation:auto}
 @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation-duration:.01ms}}
+
+/* Match the homepage's gutters and navigation at every breakpoint. */
+.page-shell{width:min(1320px,calc(100% - 112px))}
+.page-header-inner{height:82px;min-height:0}
+.page-nav{gap:37px;font-size:13px}
+.page-nav .page-nav-cta{min-width:129px;height:47px;padding:0 19px;display:flex;align-items:center;justify-content:space-between}
+.page-hero{padding-top:100px}
+@media(max-width:1000px){.page-shell{width:calc(100% - 64px)}.page-nav{gap:20px}}
+@media(min-width:701px) and (max-width:900px){
+  .page-header-inner{height:82px;min-height:0}
+  .page-brand-logo{width:44px;height:44px}
+  .page-brand-logo img{width:126px;height:126px;left:-41px;top:-23px}
+  .page-nav{gap:10px;font-size:12px}
+  .page-nav a:not(.page-nav-cta){display:block}
+}
+@media(max-width:700px){.page-shell{width:calc(100% - 40px)}.page-header-inner{height:70px;min-height:0}.page-hero{padding-top:70px}}
+
+.page-header{view-transition-name:studio-header}
+@media(prefers-reduced-motion:no-preference){
+  ::view-transition-old(root){animation:160ms ease-out both studio-page-out}
+  ::view-transition-new(root){animation:220ms ease-out both studio-page-in}
+  ::view-transition-old(studio-header),::view-transition-new(studio-header){animation-duration:160ms}
+  @keyframes studio-page-out{to{opacity:0}}
+  @keyframes studio-page-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+}

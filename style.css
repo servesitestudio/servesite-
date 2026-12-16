@@ -33,3 +33,12 @@
 
 @view-transition{navigation:auto}
 @media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation-duration:.01ms}}
+
+.header{view-transition-name:studio-header}
+@media(prefers-reduced-motion:no-preference){
+  ::view-transition-old(root){animation:160ms ease-out both studio-page-out}
+  ::view-transition-new(root){animation:220ms ease-out both studio-page-in}
+  ::view-transition-old(studio-header),::view-transition-new(studio-header){animation-duration:160ms}
+  @keyframes studio-page-out{to{opacity:0}}
+  @keyframes studio-page-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+}
